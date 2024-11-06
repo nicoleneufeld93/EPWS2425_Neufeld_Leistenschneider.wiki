@@ -22,8 +22,9 @@ Kunden laden oft übergroße Bilder, Videos oder Audiodateien in ein Content-Man
 ## Ressourcen
 
 ## Materialien
-**Exposé**
-[**Visuelle Darstellung des User Flows und der Content Map**](https://miro.com/app/board/uXjVLNO8aJY=/)
+* **Exposé**
+* **Miro-Board:** [Visuelle Darstellung des User Flows und der Content Map](https://miro.com/app/board/uXjVLNO8aJY=/)
+
 ## Mitwirkende
 
 * Nicole Neufeld
