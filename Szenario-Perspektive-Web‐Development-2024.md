@@ -7,7 +7,7 @@ Kunden laden oft übergroße Bilder, Videos oder Audiodateien in ein Content-Man
 * **Bilder:** JPEG, PNG
 * **Videos:** MP4, MOV
 * **Audio:** MP3, WAV
-**Einfacher Upload:** Per URL, Cloud-System, Drag and Drop
+* **Einfacher Upload:** Per URL, Cloud-System, Drag and Drop
 * **Komprimierungseinstellungen:** Admins können Vorgaben und Guthaben festlegen
 
 
