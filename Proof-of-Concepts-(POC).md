@@ -40,7 +40,7 @@ Das Ziel ist die Entwicklung eines Systems, welches individuelle Zugriffslinks f
 * Die Verwaltung der Links ist nicht möglich, z.B. das Löschen oder Ändern der Parameter nach der Generierung.
 
 **Fallbacks:**
-* Externe Link-Management-Dienste: Falls die Eigenentwicklung nicht funktioniert, könnten bestehende Lösungen wie Bitly-APIs genutzt werden, um Links mit zusätzlichen Parametern zu generieren.
+
 * andere Authentifizierung: Statt der Überprüfung des Links könnte ein Token System eingesetzt werden, bei dem die Benutzerrechte serverseitig geprüft werden.
 * Datenbank: Falls Parameter nicht korrekt über Links überprüft werden können, kann eine Datenbank genutzt werden, welche die Links mit den gewünschten Parametern verbindet.
 * Fallback-Links: Als Übergangslösung können Standardlinks mit minimaler Anpassung eingesetzt werden, bis die individuelle Generierung funktioniert.
