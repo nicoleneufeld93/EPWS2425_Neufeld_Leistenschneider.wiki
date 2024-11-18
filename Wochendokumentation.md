@@ -1,6 +1,7 @@
 ## 11.11.24 - 17.11.24
 * einige PoC in anderer Form spezialisiert
 * User Flow erweitert um "Link erstellen" und "Link bearbeiten"
+* Wochendokumentation erstellt und aufgearbeitet
 
 
 ## 04.11.24 - 10.11.24
