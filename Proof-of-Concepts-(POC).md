@@ -29,7 +29,7 @@ _Hier noch weitere Recherche, um wie viel Prozent reduziert werden muss/kann_
 Das Ziel ist die Entwicklung eines Systems, welches individuelle Zugriffslinks für jeden Nutzer generieren und verwalten kann. Die Links müssen ermöglichen, Benutzeranpassungen (z. B. Dateilimits, Nutzungszeit, Optimierungsparameter) festzulegen. Jeder Endnutzer erhält einen personalisierten Link, welcher auf seine Wünsche individuelle Einstellungen bereitstellt. Ein Prototyp wird erstellt, welcher Zugriffslinks mit unterschiedlichen Parametern generiert und diese für verschiedene Testbenutzer bereitstellt. Die Funktionalität der Links wird überprüft, um sicherzustellen, dass die gewünschten Parameter korrekt umgesetzt werden.
 
 **Exit-Kriterien:**
-* Zugriffslinks können für Testnutzer mit korrekten Parametern generiert werden.
+* Zugriffslinks können für Testnutzer mit korrekten Parametern generiert und verändert werden.
 * Die Links ermöglichen den Zugriff auf die vorgesehenen Einstellungen.
 * Es wird sichergestellt, dass die Parameter für jeden Link korrekt zugeordnet werden.
 * Die Links sind abgesichert und die Endnutzer können keinen Zugriff auf andere Inhalte erlangen.
