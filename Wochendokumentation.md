@@ -8,6 +8,7 @@
 * Exposé finalisiert
 * Concept Map finalisiert
 * Marktrecherche finalisiert
+* Konkurrenzanalyse finalisiert
 * Personas erstellt
 * erste PoC erstellt 
 
