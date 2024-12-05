@@ -45,6 +45,12 @@
 * hohe Qualität, aber große Dateigröße -> hohe Speicheranforderung u. Ladezeiten
 * weniger verbreitet 
 
+### AVI
+
+* bei älteren Geräten vertreten
+* große Dateien
+* Einfaches Format
+
 ## Audiodateien
 
 ### MP3
