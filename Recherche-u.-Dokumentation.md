@@ -1,4 +1,4 @@
-[Recherche Dateiformate.docx](https://github.com/user-attachments/files/17893399/Recherche.Dateiformate.docx)
+
 ## Bildformate
 ### JPEG
 
@@ -45,7 +45,8 @@
 * hohe Qualität, aber große Dateigröße -> hohe Speicheranforderung u. Ladezeiten
 * weniger verbreitet 
 
-##Audiodateien
+## Audiodateien
+
 ### MP3
 
 * beliebtestes Format
@@ -55,12 +56,15 @@
 ### WAV
 * verlustfrei, daher hohe Qualität aber sehr groß
 
-###AAC
+### AAC
 * bessere Audioqualität als MP3 und kleinere Dateigröße
 * aber auch verlustbehaftet
 * breite Unterstützung
 
 Quellen
+
 https://www.adobe.com/de/creativecloud/design/discover/graphic-format.html#anchor-11
+
 https://www.adobe.com/de/creativecloud/video/discover/best-video-format.html
+
 https://www.adobe.com/de/creativecloud/audio/discover/best-audio-format.html
