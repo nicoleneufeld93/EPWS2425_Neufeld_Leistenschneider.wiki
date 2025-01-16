@@ -1,5 +1,5 @@
-### Frontend
-# Entscheidung für Vanilla Code anstelle von React
+# Frontend
+## Entscheidung für Vanilla Code anstelle von React
 
 ## Context and Problem Statement
 
@@ -60,7 +60,7 @@ Wie stellen wir sicher, dass die Entscheidung für Vanilla Code auch wirklich um
 
 
 
-### Backend
+# Backend
 
 ## Datenbank
 
