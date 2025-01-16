@@ -146,40 +146,43 @@ Wie stellen wir sicher, dass die Entscheidung für Spring Boot erfolgreich umges
 
 ## Datenbank
 
-Entscheidung für MySQL als Datenbank
+Entscheidung für H2 als Datenbank
 ### Context and Problem Statement
-Für die Entwicklung einer Webanwendung, welche Datei-Uploads, Optimierungen und Benachrichtigungen verwaltet, wird eine Datenbank benötigt, die zuverlässig und effizient Daten speichern und abrufen kann. Die Datenbank muss benutzer- und dateibezogene Informationen, einschließlich Komprimierungsstatus, Guthabenverwaltung und Zugriffsdaten sicher speichern. Sie sollte skalierbar sein, um wachsende Anforderungen zu bewältigen, und leicht mit dem Backend integriert werden können.
+Für die Entwicklung einer Webanwendung, die Datei-Uploads, Optimierungen und Benachrichtigungen verwaltet, wird eine Datenbank benötigt. Diese muss benutzer- und dateibezogene Informationen speichern, einschließlich Komprimierungsstatus, Guthabenverwaltung und Zugriffsdaten. Die Anforderungen an die Datenbank umfassen eine einfache Einrichtung, effiziente Datenverwaltung und die Möglichkeit, lokal oder eingebettet betrieben zu werden. Da die Anwendung vorerst keine hohen Anforderungen an Skalierbarkeit und Verfügbarkeit hat, liegt der Fokus auf einfacher Handhabung und schneller Entwicklung.
 
 ### Decision Drivers
-* Zuverlässigkeit und Stabilität: Die Datenbank muss stabil und ausfallsicher sein, um Datenverluste zu vermeiden.
-* Skalierbarkeit: Die Datenbank sollte in der Lage sein, mit zunehmender Datenmenge und Benutzeranzahl mitzuwachsen.
-* Kompatibilität: Die Datenbank sollte sich problemlos mit dem gewählten Backend-Framework (Spring Boot) integrieren lassen.
-* Performance: Die Datenbank muss schnelle Lese- und Schreiboperationen für datenintensive Anwendungen bieten.
+* Einfachheit: Die Datenbank sollte schnell eingerichtet und einfach zu verwenden sein.
+* Integration: Die Datenbank muss sich problemlos in Spring Boot integrieren lassen.
+* Leichtgewicht: Eine schlanke Lösung wird bevorzugt, um Entwicklungszeit und Ressourcenverbrauch zu minimieren.
+* Persistenz: Die Daten müssen auch nach dem Neustart der Anwendung verfügbar sein.
+* Flexibilität: Sie sollte für spätere Anpassungen oder Migrationen geeignet sein.
 
 ### Considered Options
 * MySQL – Eine relationale Open-Source-Datenbank, die weit verbreitet und gut dokumentiert ist.
 * PostgreSQL – Eine fortschrittliche relationale Datenbank, bekannt für ihre umfangreichen Funktionen und ACID-Konformität.
 * MongoDB – Eine NoSQL-Datenbank, die flexibel ist und für unstrukturierte Daten verwendet werden kann.
+* H2 (im Dateimodus): Eine leichtgewichtige relationale Datenbank, die in Java-Anwendungen eingebettet werden kann.
 
 ### Decision Outcome
-**Chosen option:** MySQL, da es die beste Balance zwischen Leistung, Zuverlässigkeit und Einfachheit bietet. MySQL ist ein bewährter Standard für relationale Datenbanken und lässt sich nahtlos mit Spring Boot integrieren. Es eignet sich ideal für strukturierte Daten und unterstützt alle wesentlichen Anforderungen des Projekts, einschließlich Benutzerdatenverwaltung, Statusverfolgung und Transaktionssicherheit.
+**Chosen option:** Die H2-Datenbank, da diese eine schlanke und unkomplizierte Lösung für die Entwicklung und lokale Tests der Webanwendung bietet. Sie ermöglicht eine schnelle Entwicklung, ist einfach in Spring Boot zu integrieren und speichert Daten persistent in einer Datei. H2 ist ideal für Prototypen oder kleinere Projekte, bei denen Skalierbarkeit und komplexe Datenbankanforderungen keine Priorität haben.
 
 **Gut, weil:**
-* Einfach und zuverlässig: MySQL ist leicht zu konfigurieren und bietet eine stabile Grundlage für relationale Daten.
-* Optimiert für Webanwendungen: MySQL ist bekannt für seine Leistung in datenintensiven Anwendungen.
-* Skalierbarkeit: Unterstützt vertikale und horizontale Skalierung, wenn die Anforderungen steigen.
+* Einfachheit: Keine zusätzliche Installation oder Konfiguration eines Datenbankservers erforderlich.
+* Integration: Nahtlose Unterstützung in Spring Boot mit minimalem Aufwand.
+* Persistenz: Daten werden lokal in einer Datei gespeichert und bleiben auch nach einem Neustart erhalten.
+* Leichtgewichtig: Ressourcenschonend und ideal für Entwicklungs- und Testumgebungen.
+* Flexibilität: Spätere Migration zu einer anderen Datenbank ist möglich, da H2 SQL-Standards unterstützt.
 
 **Schlecht, weil:**
-* Begrenzte fortgeschrittene Funktionen: Im Vergleich zu Anderen fehlen einige erweiterte Funktionen, wie z. B. komplexere Abfragen
-* Performance bei extrem großen Datenmengen: Kann bei sehr großen Datensätzen und extremen Workloads an Grenzen stoßen.
-* Schwächer bei NoSQL-ähnlichen Anforderungen: Für nicht-relationale oder flexible Datenstrukturen wäre MongoDB besser geeignet.
+* Leistungsgrenzen: Bei datenintensiven Anwendungen kann die Performance beeinträchtigt sein.
+* Eingeschränkte Funktionen: Im Vergleich zu MySQL oder PostgreSQL fehlen erweiterte Features wie umfassende Benutzer- und Berechtigungsverwaltung.
 
 ### Confirmation
 Wie stellen wir sicher, dass die Entscheidung für MySQL erfolgreich umgesetzt wird?
 
 * Integrationstests: Die Datenbankintegration wird mit Spring Boot getestet, um sicherzustellen, dass alle Abfragen und Transaktionen korrekt funktionieren.
-* Lasttests: Die Datenbank wird unter verschiedenen Bedingungen getestet, um ihre Performance zu überprüfen.
-* Vergleich mit Anforderungen: Die Datenbank wird regelmäßig mit den ursprünglichen Anforderungen abgeglichen.
+* Persistenzprüfung: Überprüfen, dass die Daten auch nach einem Neustart der Anwendung erhalten bleiben.
+* Migrationstests: Die Datenbankstruktur wird so gestaltet, dass eine spätere Migration zu MySQL oder PostgreSQL möglich ist.
 
 ### Pros and Cons of the Options
 **MySQL**
@@ -194,6 +197,18 @@ Wie stellen wir sicher, dass die Entscheidung für MySQL erfolgreich umgesetzt w
 
 * Begrenzte erweiterte Funktionen
 * Performance bei extrem großen Datenmengen begrenzt
+
+
+**H2 (im Dateimodus)**
+
+**Pro:**
+* Einfache Einrichtung und Nutzung.
+* Keine zusätzliche Softwareinstallation erforderlich.
+* Perfekt für lokale Tests und kleine Projekte.
+
+**Contra:**
+* Nicht für große Datenmengen oder Produktionsumgebungen geeignet.
+* Eingeschränkte Funktionalität im Vergleich zu MySQL oder PostgreSQL.
 
 **PostgreSQL**
 
@@ -218,3 +233,4 @@ Wie stellen wir sicher, dass die Entscheidung für MySQL erfolgreich umgesetzt w
 
 * Nicht geeignet für stark relationale Daten
 * Erfordert oft eine neue Denkweise
+
