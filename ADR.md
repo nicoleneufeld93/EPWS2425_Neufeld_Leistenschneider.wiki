@@ -61,6 +61,83 @@ Wie stellen wir sicher, dass die Entscheidung für Vanilla Code auch wirklich um
 
 
 # Backend
+## Entscheidung für Springboot als Backend
+
+### Context and Problem Statement
+Im Rahmen eines Projekts wird eine Webanwendung entwickelt, die Nutzern ermöglicht, Dateien hochzuladen, zu optimieren und herunterzuladen. Das Backend muss sicher, leistungsfähig und skalierbar sein, um mehrere gleichzeitige Zugriffe sowie die Verarbeitung großer Dateien zu unterstützen. Zusätzlich werden Funktionen wie Benachrichtigungen und die Verwaltung eines Guthabensystems benötigt. Es muss ein Framework gewählt werden, das die Entwicklung dieser komplexen Backend-Funktionen erleichtert und zukunftssicher ist.
+
+### Decision Drivers
+
+* Das Framework sollte zuverlässig und stabil sein, um umfangreiche Datenverarbeitungsprozesse zu bewältigen.
+* Es sollte sicher sein, insbesondere bei der Datenverarbeitung.
+* Skalierbarkeit ist entscheidend, um wachsende Anforderungen und gleichzeitige Benutzerzugriffe zu unterstützen.
+* Die Integration von Datenbanken und APIs sollte einfach sein.
+
+### Considered Options
+
+* **Spring Boot** – Ein Framework für Java, das schnelle Entwicklung und Integration durch Konventionen über Konfiguration ermöglicht.
+* **Django** – Ein Python-Framework, das eine schnelle Entwicklung und integrierten Sicherheitsmechanismen bietet.
+* **Node.js mit Express** – Ein leichtgewichtiges, asynchrones Framework für JavaScript, das sich gut für flexible Anwendungen eignet.
+
+### Decision Outcome
+
+**Chosen option:** Java mit Spring Boot, da es die Anforderungen des Projekts in Bezug auf Stabilität und Skalierbarkeit optimal erfüllt. Es bietet eine starke Grundlage für die Verarbeitung großer Datenmengen und gleichzeitiger Benutzerzugriffe. Mit der Integration von APIs und Datenbankunterstützung ist Spring Boot ideal für dieses Projekt geeignet.
+
+**Gut, weil:**
+* Leistungsstark und stabil: Spring Boot ermöglicht eine effiziente, stabile Backend-Entwicklung.
+* Skalierbarkeit: Spring Boot ist geeignet für Anwendungen, die wachsen oder mehrere Instanzen ausführen müssen.
+* Große Community und Ökosystem: Viele Bibliotheken, Plugins und Support-Optionen sind verfügbar.
+* Modularität: APIs, Services und andere Funktionalitäten können leicht integriert werden.
+
+**Schlecht, weil:**
+* Steilere Lernkurve: Die Einstiegshürde in Spring Boot ist höher im Vergleich zu anderen Frameworks.
+Größerer Ressourcenverbrauch: Java-Anwendungen sind tendenziell speicherintensiver als Frameworks wie Node.js.
+Overhead für kleinere Projekte: Spring Boot könnte überdimensioniert sein, wenn nur wenige Funktionen benötigt werden.
+
+### Confirmation
+Wie stellen wir sicher, dass die Entscheidung für Spring Boot erfolgreich umgesetzt wird?
+
+* Regelmäßige Code-Reviews: Der Code wird regelmäßig überprüft.
+* Testing: Unit- und Integrationstests sichern die korrekte Implementierung von Funktionen.
+* Performance-Tests: Die Leistungsfähigkeit wird unter Last geprüft.
+* Vergleich mit Anforderungen: Das System wird regelmäßig mit den ursprünglichen Projektzielen abgeglichen.
+
+### Pros and Cons of the Options
+**Spring Boot**
+
+**Pro**
+
+* Leistungsstark, sicher, skalierbar
+* Große Community und Dokumentation
+* Modularität
+
+**Contra**
+
+* Steilere Lernkurve
+* Ressourcenintensiv
+
+**Django**
+
+**Pro**
+
+* Schnelle Entwicklung dank Python
+* Eingebaute Sicherheitsfunktionen
+
+**Contra**
+
+* Performance-Limitierungen bei größeren Anwendungen
+
+**Node.js mit Express**
+
+**Pro**
+
+* Leichtgewichtig und flexibel
+* Gut für Echtzeitanwendungen
+
+**Contra**
+
+* Schwächer bei speicherintensiven Prozessen
+* Asynchronität kann komplex sein
 
 ## Datenbank
 
